@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Coup de Marteau"><rect width="64" height="64" rx="14" fill="#0b1322"/><g transform="rotate(-38 30 30)">
+  <rect x="13" y="15" width="30" height="13" rx="2.5" fill="#f5c518"/>
+  <rect x="9" y="12.5" width="7" height="18" rx="2" fill="#f5c518"/>
+  <rect x="40" y="12.5" width="7" height="18" rx="2" fill="#f5c518"/>
+  <rect x="26" y="27" width="5" height="27" rx="2.5" fill="#f5f1e8"/>
+</g>
+<rect x="31" y="50" width="25" height="6" rx="2" fill="#f5c518"/></svg>

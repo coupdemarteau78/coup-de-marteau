@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coupdemarteau78.github.io/coup-de-marteau/sitemap.xml
